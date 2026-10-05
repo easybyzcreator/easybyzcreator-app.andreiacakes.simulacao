@@ -1,0 +1,6 @@
+{
+  "name": "app.andreiacakes.simulacao",
+  "description": "Simulação e cardápio de bolos e doces artesanais - Andréia Cakes USA",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
