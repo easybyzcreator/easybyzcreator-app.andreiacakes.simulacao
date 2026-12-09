@@ -196,6 +196,7 @@ export default function App() {
               tagTitle={settings?.tagTitle}
               tagLogo={settings?.tagLogo}
               tagUrl={settings?.tagUrl}
+              showMentorTag={false}
             />
           </>
         )}

@@ -10299,6 +10299,7 @@ TOTAL: ${currencySymbol} ${orderTotalStr}
           tagTitle={settings?.tagTitle}
           tagLogo={settings?.tagLogo}
           tagUrl={settings?.tagUrl}
+          showMentorTag={true}
         />
       </div>
       </main>
