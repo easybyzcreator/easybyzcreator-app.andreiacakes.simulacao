@@ -111,7 +111,7 @@ export default function App() {
         }
 
         // Update PWA Apple Touch Icon and Favicon
-        const currentIconUrl = data.pwaIcon || 'https://i.postimg.cc/g0nt3BKf/patitour-2026-09-21T134229-803.png';
+        const currentIconUrl = data.pwaIcon || 'https://raw.githubusercontent.com/easybyzcreator/imagens/467e330206e0b8e0c284ec2e406f353009aa769c/pwa%20andreia%20cakes.png';
         const appleTouchIcon = document.getElementById('apple-touch-icon');
         if (appleTouchIcon) {
           appleTouchIcon.setAttribute('href', currentIconUrl);

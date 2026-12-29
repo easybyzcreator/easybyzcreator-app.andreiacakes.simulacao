@@ -72,11 +72,11 @@ export default function Footer({
             className="w-full h-full"
             style={{
               backgroundColor: '#342825',
-              WebkitMaskImage: 'url("https://raw.githubusercontent.com/easybyzcreator/imagens/b3f82b0861a80f5ef408357e479ba01d5cd42b1d/logo%20easy%20byz%20-%20fundo%20transparente.png")',
+              WebkitMaskImage: 'url("https://raw.githubusercontent.com/easybyzcreator/imagens/467e330206e0b8e0c284ec2e406f353009aa769c/logo%20easy%20byz%20-%20fundo%20transparente.png")',
               WebkitMaskSize: 'contain',
               WebkitMaskRepeat: 'no-repeat',
               WebkitMaskPosition: 'center',
-              maskImage: 'url("https://raw.githubusercontent.com/easybyzcreator/imagens/b3f82b0861a80f5ef408357e479ba01d5cd42b1d/logo%20easy%20byz%20-%20fundo%20transparente.png")',
+              maskImage: 'url("https://raw.githubusercontent.com/easybyzcreator/imagens/467e330206e0b8e0c284ec2e406f353009aa769c/logo%20easy%20byz%20-%20fundo%20transparente.png")',
               maskSize: 'contain',
               maskRepeat: 'no-repeat',
               maskPosition: 'center'
